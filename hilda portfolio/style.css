@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+header {
+  background-color: #001f3f; /* Bleu marine */
+  color: white;
+  padding: 60px 20px;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+  
+ 
+}
+
+.intro-text h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.name {
+  color: #00aaff;
+}
+
+.intro-text p {
+  font-size: 1.2em;
+}
+
+.intro-image img {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  border: 4px solid #00aaff;
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+.about, .skills {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.about h2, .skills h2 {
+  color: #001f3f;
+  font-size: 1.8em;
+  border-bottom: 2px solid #00aaff;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1em;
+  line-height: 1.6em;
+}
+
+.skills table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.skills th, .skills td {
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.skills th {
+  background-color: #001f3f;
+  color: white;
+}
+
+footer {
+  background-color: #001f3f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: #00aaff;
+  margin: 0 10px;
+  font-size: 24px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #66d9ff;
+}

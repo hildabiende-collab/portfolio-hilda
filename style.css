@@ -1,0 +1,136 @@
+/* ==========================================================================
+   1. STYLES GÉNÉRAUX
+   ========================================================================== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+/* ==========================================================================
+   2. EN-TÊTE & MISE EN PAGE 2 COLONNES (CORRIGÉ POUR TON HTML)
+   ========================================================================== */
+header.hero-section {
+  background-color: #001f3f; /* Bleu marine */
+  color: white;
+  padding: 60px 20px;
+}
+
+/* C'est ce conteneur qui force la photo à gauche et le texte à droite */
+.hero-container {
+  display: flex !important;
+  flex-direction: row !important; /* Aligne l'image et le texte sur la même ligne */
+  align-items: center;           /* Centre verticalement l'image et le texte */
+  justify-content: center;       /* Centre l'ensemble au milieu de l'écran */
+  gap: 50px;                     /* Crée un bel espace de 50px entre la photo et les écrits */
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Alignement et espacement des textes */
+.hero-text {
+  text-align: left !important;   /* Aligne tes écrits à gauche */
+}
+
+.hero-text h1 {
+  font-size: 2.5em;
+  margin: 0 0 10px 0;
+}
+
+.hero-text h2 {
+  font-size: 1.5em;
+  color: #00aaff;                /* Bleu clair pour ton titre pro */
+  margin: 0 0 15px 0;
+}
+
+.hero-text p {
+  font-size: 1.2em;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Le grand cercle parfait pour ta photo */
+.intro-image.profile-clip {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;                /* Empêche l'image de se contracter */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5); /* Effet d'ombre portée */
+}
+
+.intro-image.profile-clip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;             /* Empêche la déformation */
+  object-position: center top;
+}
+
+/* ==========================================================================
+   3. SECTIONS ABOUT & SKILLS
+   ========================================================================== */
+.about, .skills {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.about h2, .skills h2 {
+  color: #001f3f;
+  font-size: 1.8em;
+  border-bottom: 2px solid #00aaff;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1em;
+  line-height: 1.6em;
+}
+
+.skills table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.skills th, .skills td {
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.skills th {
+  background-color: #001f3f;
+  color: white;
+}
+
+/* ==========================================================================
+   4. PIED DE PAGE (FOOTER)
+   ========================================================================== */
+footer {
+  background-color: #001f3f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: #00aaff;
+  margin: 0 10px;
+  font-size: 24px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #66d9ff;
+}
